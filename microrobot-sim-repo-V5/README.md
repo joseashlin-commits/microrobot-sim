@@ -98,8 +98,3 @@ In 1000 cSt silicone oil at 10 mT, with free-space hydrodynamics:
 - **Offline:** download `index.html` and double-click it. It's one self-contained file with the 3D library built in.
 - **Keyboard:** ← → steer (3-axis), ↑ ↓ reverse, Space toggles the field, `[` `]` change frequency, `P` toggles present mode.
 
-## How it was built
-
-I specified the simulator, supplied the rig design, coil calculations and robot CAD, and checked its outputs against my own calculations. The code and the boundary-element computation were written with Claude (Anthropic), an AI assistant, working from my specification. Built with three.js.
-
-— Ashlin Jose, MEng Mechanical Engineering, UCL
